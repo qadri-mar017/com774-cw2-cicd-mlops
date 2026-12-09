@@ -1,0 +1,15 @@
+{
+  "registered_model": "cicd-failure-model",
+  "version": 1,
+  "full_data_metrics": {
+    "f1": 0.2377,
+    "recall": 0.8423,
+    "precision": 0.1384,
+    "roc_auc": 0.8829
+  },
+  "ci_gate": {
+    "min_roc_auc": 0.7,
+    "min_recall": 0.5,
+    "note": "CI uses a fast Logistic Regression on a 3,000-row sample"
+  }
+}
